@@ -1,0 +1,29 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "extra_cfg": [
+    "has_unsafe_attr",
+    "use_tls_attach_guard"
+  ],
+  "module_name_overrides": {
+    "external_rust_crates_jni_license": "external_rust_crates_jni-0.22_license",
+    "libjni": "libjni_0_22",
+    "libjni_sys": "libjni_sys_0_4"
+  },
+  "package": {
+    "jni": {
+      "license_text": [
+        ":external_rust_jni-rs_license_text"
+      ]
+    },
+    "jni-macros": {
+      "license_text": [
+        ":external_rust_jni-rs_license_text"
+      ]
+    }
+  },
+  "workspace_excludes": [
+    "javac"
+  ]
+}
