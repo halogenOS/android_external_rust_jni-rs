@@ -74,7 +74,7 @@ walkdir = "2"
 rusty-fork.workspace = true
 trybuild.workspace = true
 javac.workspace = true
-criterion = { version = "0.7", features = ["html_reports"] }
+criterion = { version = "0.8", features = ["html_reports"] }
 assert_matches = "1.5.0"
 lazy_static = "1"
 static_assertions = "1"
