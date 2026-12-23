@@ -68,7 +68,7 @@ libloading = { workspace = true, optional = true }
 java-locator = { workspace = true, optional = true }
 
 [build-dependencies]
-walkdir = "2"
+walkdir = "3"
 
 [dev-dependencies]
 rusty-fork.workspace = true
